@@ -1,0 +1,9 @@
+env
+__pycache__/
+*.pyc
+.venv/
+venv/
+datasets/cache/
+benchmarks/
+results/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
